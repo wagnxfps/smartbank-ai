@@ -1,0 +1,452 @@
+{
+  "source": "Transcricao da saida do script Python que consultou a API Plaid Sandbox; dados ficticios, nao exportacao bruta da API.",
+  "limitations": "Categorias individuais, identificadores de contas e transacoes e vinculos entre contas e transacoes nao estavam na saida. Nao inferir. Saldos de credito disponiveis nao equivalem a dinheiro. Valores positivos representam saidas, inclusive transferencias.",
+  "accounts": [
+    {
+      "name": "Plaid Checking",
+      "type": "depository",
+      "balances": {
+        "current": 110,
+        "available": 100,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Saving",
+      "type": "depository",
+      "balances": {
+        "current": 210,
+        "available": 200,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid CD",
+      "type": "depository",
+      "balances": {
+        "current": 1000,
+        "available": null,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Credit Card",
+      "type": "credit",
+      "balances": {
+        "current": 410,
+        "available": null,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Money Market",
+      "type": "depository",
+      "balances": {
+        "current": 43200,
+        "available": 43200,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid IRA",
+      "type": "investment",
+      "balances": {
+        "current": 320.76,
+        "available": null,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid 401k",
+      "type": "investment",
+      "balances": {
+        "current": 23631.9805,
+        "available": null,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Student Loan",
+      "type": "loan",
+      "balances": {
+        "current": 65262,
+        "available": null,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Mortgage",
+      "type": "loan",
+      "balances": {
+        "current": 56302.06,
+        "available": null,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid HSA",
+      "type": "depository",
+      "balances": {
+        "current": 6009,
+        "available": 6009,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Cash Management",
+      "type": "depository",
+      "balances": {
+        "current": 12060,
+        "available": 12060,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Auto Loan",
+      "type": "loan",
+      "balances": {
+        "current": 23211.33,
+        "available": null,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Home Equity Line of Credit",
+      "type": "loan",
+      "balances": {
+        "current": 13500.5,
+        "available": 47647.5,
+        "iso_currency_code": "USD"
+      }
+    },
+    {
+      "name": "Plaid Business Credit Card",
+      "type": "credit",
+      "balances": {
+        "current": 5020,
+        "available": 4980,
+        "iso_currency_code": "USD"
+      }
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-11-23",
+      "name": "Uber 072515 SF**POOL**",
+      "amount": 6.33,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "name": "Uber 063015 SF**POOL**",
+      "amount": 5.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "United Airlines",
+      "amount": -500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "name": "McDonald's",
+      "amount": 12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "name": "Starbucks",
+      "amount": 4.33,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "name": "SparkFun",
+      "amount": 89.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "name": "CREDIT CARD 3333 PAYMENT *//",
+      "amount": 25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "name": "INTRST PYMNT",
+      "amount": -4.22,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "name": "CD DEPOSIT .INITIAL.",
+      "amount": 1000,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-25",
+      "name": "United Airlines",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "name": "Tectra Inc",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "name": "Madison Bicycle Shop",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "name": "KFC",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "name": "AUTOMATIC PAYMENT - THANK",
+      "amount": 2078.5,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "name": "Touchstone Climbing",
+      "amount": 78.5,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "name": "ACH Electronic CreditGUSTO PAY 123456",
+      "amount": 5850,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "name": "Uber 072515 SF**POOL**",
+      "amount": 6.33,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-11",
+      "name": "Uber 063015 SF**POOL**",
+      "amount": 5.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-09",
+      "name": "United Airlines",
+      "amount": -500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-08",
+      "name": "McDonald's",
+      "amount": 12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-08",
+      "name": "Starbucks",
+      "amount": 4.33,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-07",
+      "name": "SparkFun",
+      "amount": 89.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-11",
+      "name": "CREDIT CARD 3333 PAYMENT *//",
+      "amount": 25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-06",
+      "name": "INTRST PYMNT",
+      "amount": -4.22,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-10",
+      "name": "CD DEPOSIT .INITIAL.",
+      "amount": 1000,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "name": "United Airlines",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-21",
+      "name": "Tectra Inc",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-20",
+      "name": "Madison Bicycle Shop",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-20",
+      "name": "KFC",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-20",
+      "name": "AUTOMATIC PAYMENT - THANK",
+      "amount": 2078.5,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-09",
+      "name": "Touchstone Climbing",
+      "amount": 78.5,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-10",
+      "name": "ACH Electronic CreditGUSTO PAY 123456",
+      "amount": 5850,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-24",
+      "name": "Uber 072515 SF**POOL**",
+      "amount": 6.33,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-11",
+      "name": "Uber 063015 SF**POOL**",
+      "amount": 5.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-09",
+      "name": "United Airlines",
+      "amount": -500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-08",
+      "name": "McDonald's",
+      "amount": 12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-08",
+      "name": "Starbucks",
+      "amount": 4.33,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-07",
+      "name": "SparkFun",
+      "amount": 89.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-11",
+      "name": "CREDIT CARD 3333 PAYMENT *//",
+      "amount": 25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-06",
+      "name": "INTRST PYMNT",
+      "amount": -4.22,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-10",
+      "name": "CD DEPOSIT .INITIAL.",
+      "amount": 1000,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-26",
+      "name": "United Airlines",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-21",
+      "name": "Tectra Inc",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-20",
+      "name": "Madison Bicycle Shop",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-20",
+      "name": "KFC",
+      "amount": 500,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-20",
+      "name": "AUTOMATIC PAYMENT - THANK",
+      "amount": 2078.5,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-09",
+      "name": "Touchstone Climbing",
+      "amount": 78.5,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-09-10",
+      "name": "ACH Electronic CreditGUSTO PAY 123456",
+      "amount": 5850,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "INTRST PYMNT",
+      "amount": -4.22,
+      "currency": "USD"
+    }
+  ],
+  "summary": {
+    "account_count": 14,
+    "transaction_count": 49,
+    "positive_outflows": 33448.38,
+    "currency": "USD",
+    "category_totals": [
+      {
+        "category": "TRANSFER_OUT",
+        "amount": 20550
+      },
+      {
+        "category": "LOAN_PAYMENTS",
+        "amount": 6310.5
+      },
+      {
+        "category": "FOOD_AND_DRINK",
+        "amount": 1548.99
+      },
+      {
+        "category": "OTHER_AGGREGATE",
+        "amount": 5038.89
+      }
+    ]
+  }
+}

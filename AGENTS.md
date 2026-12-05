@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All figures come from `src/data/plaid-sandbox.json`, read by `src/lib/finance-data.ts` into integer cents; pages and the assistant derive from it and never infer per-transaction categories or account links. Why: one source keeps charts, cards and answers consistent, and the data must not be extended.
+- The assistant (`src/lib/assistant.ts`) is local and rule-based, with no model or network call. Why: the app must run without paid services or external APIs.
+- Format money with `formatUSD`, never `Intl`. Why: identical output on server and browser.
+- Chat UI is composed from `src/components/ai-elements`; no persistence, single conversation. Why: the user's choice.
+- Dark theme only: `:root` in `src/styles.css` holds the dark palette, with no light variant. Why: the brief asks for a dark fintech look.
+- Keep `openspec/` and `README.md` in Portuguese and update `tasks.md` when scope changes. Why: required project documentation.
