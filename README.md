@@ -80,3 +80,77 @@ financeiras foram feitas diretamente na API Sandbox da Plaid via Python.
 - Desenvolvimento e publicação da aplicação no Lovable.
 
 As consultas financeiras foram realizadas diretamente pela API Sandbox da Plaid via Python, devido às limitações do servidor MCP instalado. O assistente utiliza respostas locais.
+
+
+## Configuração dos servidores MCP
+
+### Pluggy
+
+No Codex CLI, execute:
+
+```powershell
+codex.cmd mcp add pluggy --url https://mcp.pluggy.ai/mcp
+```
+
+Realize a autorização solicitada e utilize `/mcp` para verificar a conexão.
+
+### Plaid
+
+1. Crie uma conta no portal de desenvolvedores da Plaid.
+2. Obtenha o Client ID e o Secret do ambiente Sandbox.
+3. Instale o uv no Windows:
+
+```powershell
+winget install --id astral-sh.uv -e
+```
+
+4. Configure o servidor `mcp-server-plaid` utilizando STDIO e o caminho do uvx.
+5. Configure as variáveis de ambiente PLAID_CLIENT_ID, PLAID_SECRET e PLAID_ENV (sandbox).
+6. Verifique a conexão utilizando `/mcp` no Codex.
+
+Nunca compartilhe credenciais ou tokens de acesso.
+
+## Cenário escolhido
+
+O SmartBank AI foi desenvolvido para clientes de um banco digital que desejam consultar suas informações financeiras em uma interface de conversa simples e intuitiva.
+
+## Melhorias implementadas
+
+- Dashboard financeiro interativo.
+- Separação entre ativos e dívidas.
+- Filtros de entradas e saídas.
+- Análise de categorias e padrões financeiros.
+- Interface responsiva em português.
+- Integração de 14 contas e 49 transações fictícias do Sandbox.
+
+A especificação inicial foi elaborada no formato OpenSpec. Após a criação da interface no Lovable, os dados demonstrativos foram atualizados com os resultados obtidos pela API Sandbox da Plaid.
+
+## Evidências do projeto
+
+### Conexão dos servidores MCP
+
+![Conexões MCP](evidencias/mcp-conexoes.png)
+
+### Análise financeira do Sandbox
+
+![Análise financeira](evidencias/plaid-analise-financeira.png)
+
+### Dashboard financeiro
+
+![Dashboard](evidencias/lovable-dashboard.png)
+
+### Assistente financeiro em funcionamento
+
+![Assistente](evidencias/lovable-assistente.png)
+
+### Integração Lovable e GitHub
+
+![GitHub](evidencias/lovable-github.png)
+
+## Considerações finais
+
+Projeto desenvolvido para o desafio educacional da DIO, aplicando conceitos de inteligência artificial, MCP, Open Finance, APIs, Python e desenvolvimento web com Lovable.
+
+O aplicativo utiliza dados fictícios e respostas locais, sem conexão bancária em tempo real.
+
+Desenvolvido por Wagner Alves.
