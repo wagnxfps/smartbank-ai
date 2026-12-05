@@ -63,3 +63,20 @@ financeiras foram feitas diretamente na API Sandbox da Plaid via Python.
 - [openspec/changes/smartbank-ai/proposal.md](openspec/changes/smartbank-ai/proposal.md)
 - [openspec/changes/smartbank-ai/design.md](openspec/changes/smartbank-ai/design.md)
 - [openspec/changes/smartbank-ai/tasks.md](openspec/changes/smartbank-ai/tasks.md)
+## 🚀 Aplicação publicada
+
+- [SmartBank AI — Lovable](https://smartbank-ai.lovable.app/)
+- [Protótipo inicial — GitHub Pages](https://wagnxfps.github.io/smartbank-ai-mcp/)
+- [Repositório do protótipo inicial](https://github.com/wagnxfps/smartbank-ai-mcp)
+
+## Resultados obtidos
+
+- Conexão MCP Pluggy: 37 ferramentas disponíveis.
+- Conexão MCP Plaid: 4 ferramentas disponíveis.
+- Criação de Item bancário fictício no Sandbox.
+- Consulta de 14 contas bancárias.
+- Consulta de 49 transações.
+- Identificação de padrões financeiros.
+- Desenvolvimento e publicação da aplicação no Lovable.
+
+As consultas financeiras foram realizadas diretamente pela API Sandbox da Plaid via Python, devido às limitações do servidor MCP instalado. O assistente utiliza respostas locais.
